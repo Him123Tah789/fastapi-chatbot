@@ -1,0 +1,8 @@
+FastAPI
+uvicorn
+pydantic
+httpx
+aiofiles
+python-multipart
+python-dotenv
+PyPDF2
